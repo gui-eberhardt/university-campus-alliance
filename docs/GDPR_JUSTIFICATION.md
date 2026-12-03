@@ -1,4 +1,4 @@
-# Dublin Campus Alliance – Privacy choices justified with GDPR
+# University Campus Alliance – Privacy choices justified with GDPR
 
 All seven members are **joint controllers** of the alliance warehouse (GDPR Art. 26): they decide together why
 and how the combined data is used, so they sign a joint-controller agreement that says who answers data

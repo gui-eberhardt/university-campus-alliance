@@ -1,5 +1,5 @@
 -- =====================================================================
--- Dublin Campus Alliance - create the integration database
+-- University Campus Alliance - create the integration database
 -- Owner: Guilherme
 -- Run in pgAdmin connected to the default 'postgres' database
 -- (CREATE DATABASE cannot run inside alliance_db itself).

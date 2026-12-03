@@ -1,5 +1,5 @@
 -- =====================================================================
--- Dublin Campus Alliance - STAGING: guilherme
+-- University Campus Alliance - STAGING: guilherme
 -- Owner: Guilherme
 -- Source : the member's pgAdmin plain-SQL export (not published; data reproduced below, emails on reserved .example domains)
 -- Target : schema stg_guilherme in database alliance_db

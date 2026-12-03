@@ -1,5 +1,5 @@
 -- =====================================================================
--- Dublin Campus Alliance - Advanced privacy: k-anonymity
+-- University Campus Alliance - Advanced privacy: k-anonymity
 -- Owner: Mile
 -- Run after 30_security.sql (as the owner / postgres).
 --

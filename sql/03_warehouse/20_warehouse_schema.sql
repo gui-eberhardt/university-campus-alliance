@@ -1,5 +1,5 @@
 -- =====================================================================
--- Dublin Campus Alliance - DATA WAREHOUSE: STAR SCHEMA (Part 2: Warehouse)
+-- University Campus Alliance - DATA WAREHOUSE: STAR SCHEMA (Part 2: Warehouse)
 -- Owner: Rogelio
 -- Database : alliance_db        Schema : dw
 -- Run after: 02_integration/10_integration.sql

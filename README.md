@@ -1,10 +1,10 @@
-# Dublin Campus Alliance – Student Success Warehouse
+# University Campus Alliance – Student Success Warehouse
 
 **Seven university databases, one privacy-safe data warehouse.** A team of seven integrated seven independently designed PostgreSQL databases into one star schema, pseudonymised every student before the data was shared, and built a Tableau dashboard that answers a Board question: *where are grades weakest, and which students should get support early?*
 
 ![Tableau dashboard](docs/images/dashboard.png)
 
-**Live dashboard:** [Dublin Campus Alliance – Student Success Early Warning on Tableau Public](https://public.tableau.com/app/profile/guilherme.eberhardt/viz/DublinUniversityAlliance-StudentSuccess/AllianceDashboard)
+**Live dashboard:** [University Campus Alliance – Student Success Early Warning on Tableau Public](https://public.tableau.com/app/profile/guilherme.eberhardt/viz/UniversityCampusAlliance-StudentSuccess/AllianceDashboard)
 
 > This is **Part 2**. Part 1, [University Data Platform](https://github.com/gui-eberhardt/university-data-platform), is the single-university database (PostgreSQL, MongoDB, Neo4j) that became one of the seven sources here.
 
@@ -82,7 +82,7 @@ sql/03_warehouse          20 → 22  star schema, ETL procedure, reconciliation
 sql/04_security           30 → 32  roles, RLS, masking, re-identification, tests, k-anonymity
 sql/05_analysis           40 → 41  risk rule, module KPIs, Tableau exports
 sql/06_recommendation     50       partitioning and skew demo
-tableau/          dublin_campus_alliance.twbx (data extract included)
+tableau/          university_campus_alliance.twbx (data extract included)
 docs/             DECISIONS.md, GDPR_JUSTIFICATION.md, RECOMMENDATION.md, BUSINESS_IMPACT.md,
                   data_dictionary.pdf, images/
 ```
@@ -111,7 +111,7 @@ psql -d alliance_db \
 
 Expected: 61/61 staging checks `OK`, 324 rows in `dw.fact_enrolment`, every member `OK` in the reconciliation, 17/17 security tests `PASS`. The whole sequence was tested on an empty database with `ON_ERROR_STOP`. Every script is idempotent, and `30_security.sql` must be re-run after the warehouse is rebuilt. In pgAdmin, open each file in the same order and press F5.
 
-**Tableau:** open `tableau/dublin_campus_alliance.twbx` (data extract included), or use the live link above. The pseudonyms in `data/tableau/` change whenever the warehouse is rebuilt, because each build generates a new salt.
+**Tableau:** open `tableau/university_campus_alliance.twbx` (data extract included), or use the live link above. The pseudonyms in `data/tableau/` change whenever the warehouse is rebuilt, because each build generates a new salt.
 
 ## Design decisions
 

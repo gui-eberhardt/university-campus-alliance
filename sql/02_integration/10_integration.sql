@@ -1,5 +1,5 @@
 -- =====================================================================
--- Dublin Campus Alliance - INTEGRATION LAYER (Part 1: Integrate)
+-- University Campus Alliance - INTEGRATION LAYER (Part 1: Integrate)
 -- Owner: Carolina (each member mapped their own database)
 -- Database : alliance_db        Schema : integration
 -- Run after: 01_staging (all 7 stg_ schemas loaded)

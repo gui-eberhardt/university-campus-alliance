@@ -1,5 +1,5 @@
 -- =====================================================================
--- Dublin Campus Alliance - INTEGRATION CHECKS
+-- University Campus Alliance - INTEGRATION CHECKS
 -- Owner: Carolina
 -- Run after 10_integration.sql. Each query answers one question.
 -- =====================================================================

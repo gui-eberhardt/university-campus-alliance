@@ -1,5 +1,5 @@
 -- =====================================================================
--- Dublin Campus Alliance - SECURITY TESTS (Part 3)
+-- University Campus Alliance - SECURITY TESTS (Part 3)
 -- Owner: Mile
 -- Run after 30_security.sql, connected as postgres (superuser).
 -- Each test logs in as a demo user (SET SESSION AUTHORIZATION), tries

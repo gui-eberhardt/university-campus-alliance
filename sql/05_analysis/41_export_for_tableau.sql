@@ -1,5 +1,5 @@
 -- =====================================================================
--- Dublin Campus Alliance - EXPORT FOR TABLEAU PUBLIC (Part 4: Analyse)
+-- University Campus Alliance - EXPORT FOR TABLEAU PUBLIC (Part 4: Analyse)
 -- Owner: Stephanie
 -- Tableau Public cannot connect to PostgreSQL, so each query below is
 -- saved as a CSV and loaded into Tableau as a text file.

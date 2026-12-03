@@ -1,4 +1,4 @@
-# Dublin Campus Alliance – Architecture Recommendation
+# University Campus Alliance – Architecture Recommendation
 
 **Recommendation in one line:**
 Run the alliance warehouse on a **managed PostgreSQL service in an EU cloud region (Ireland)**, with a

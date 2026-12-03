@@ -1,5 +1,5 @@
 -- =====================================================================
--- Dublin Campus Alliance - ETL IN SQL (Part 2: Warehouse)
+-- University Campus Alliance - ETL IN SQL (Part 2: Warehouse)
 -- Owner: Guilherme
 -- Loads the star schema from the integration layer.
 -- Run after: 20_warehouse_schema.sql

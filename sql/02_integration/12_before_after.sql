@@ -1,5 +1,5 @@
 -- =====================================================================
--- Dublin Campus Alliance - BEFORE vs AFTER the shared data dictionary
+-- University Campus Alliance - BEFORE vs AFTER the shared data dictionary
 -- Owner: Carolina
 -- Run after 10_integration.sql. Good screenshots for the integration slide.
 -- =====================================================================

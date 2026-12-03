@@ -1,5 +1,5 @@
 -- =====================================================================
--- Dublin Campus Alliance - WAREHOUSE CHECKS
+-- University Campus Alliance - WAREHOUSE CHECKS
 -- Owner: Guilherme
 -- Run after 21_etl.sql. Each query answers one question.
 -- =====================================================================

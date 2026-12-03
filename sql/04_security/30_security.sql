@@ -1,5 +1,5 @@
 -- =====================================================================
--- Dublin Campus Alliance - PROTECT THE DATA (Part 3)
+-- University Campus Alliance - PROTECT THE DATA (Part 3)
 -- Owner: Mile
 -- Database : alliance_db
 -- Run after: 03_warehouse/21_etl.sql (run it again if you rebuild dw)

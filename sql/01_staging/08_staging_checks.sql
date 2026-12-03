@@ -1,5 +1,5 @@
 -- =====================================================================
--- Dublin Campus Alliance - STAGING CHECKS
+-- University Campus Alliance - STAGING CHECKS
 -- Owner: Guilherme
 -- Business question: did every row in the members' backups arrive
 -- in staging? Expected = INSERT lines counted in each backup file.

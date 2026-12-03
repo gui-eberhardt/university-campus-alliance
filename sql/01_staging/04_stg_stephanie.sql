@@ -1,5 +1,5 @@
 -- =====================================================================
--- Dublin Campus Alliance - STAGING: stephanie
+-- University Campus Alliance - STAGING: stephanie
 -- Owner: Stephanie
 -- Source : the member's pgAdmin plain-SQL export (not published; data reproduced below, emails on reserved .example domains)
 -- Target : schema stg_stephanie in database alliance_db

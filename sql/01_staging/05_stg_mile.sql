@@ -1,5 +1,5 @@
 -- =====================================================================
--- Dublin Campus Alliance - STAGING: mile
+-- University Campus Alliance - STAGING: mile
 -- Owner: Mile
 -- Source : the member's pgAdmin plain-SQL export (not published; data reproduced below, emails on reserved .example domains)
 -- Target : schema stg_mile in database alliance_db

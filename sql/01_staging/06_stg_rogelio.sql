@@ -1,5 +1,5 @@
 -- =====================================================================
--- Dublin Campus Alliance - STAGING: rogelio
+-- University Campus Alliance - STAGING: rogelio
 -- Owner: Rogelio
 -- Source : the member's pgAdmin plain-SQL export (not published; data reproduced below, emails on reserved .example domains)
 -- Target : schema stg_rogelio in database alliance_db

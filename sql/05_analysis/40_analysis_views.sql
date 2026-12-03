@@ -1,5 +1,5 @@
 -- =====================================================================
--- Dublin Campus Alliance - ANALYSIS LAYER (Part 4: Analyse)
+-- University Campus Alliance - ANALYSIS LAYER (Part 4: Analyse)
 -- Owner: Stephanie
 -- Database : alliance_db        Schema : analysis
 -- Run after: 04_security/30_security.sql

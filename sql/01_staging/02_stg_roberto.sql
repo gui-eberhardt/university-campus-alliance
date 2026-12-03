@@ -1,5 +1,5 @@
 -- =====================================================================
--- Dublin Campus Alliance - STAGING: roberto
+-- University Campus Alliance - STAGING: roberto
 -- Owner: Roberto
 -- Source : the member's pgAdmin plain-SQL export (not published; data reproduced below, emails on reserved .example domains)
 -- Target : schema stg_roberto in database alliance_db

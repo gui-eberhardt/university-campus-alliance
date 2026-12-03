@@ -1,5 +1,5 @@
 -- =====================================================================
--- Dublin Campus Alliance - PARTITIONING DEMO (Part 5: Recommend)
+-- University Campus Alliance - PARTITIONING DEMO (Part 5: Recommend)
 -- Owner: Oscar
 -- Run after: 03_warehouse/21_etl.sql
 --

@@ -1,4 +1,4 @@
-# Dublin Campus Alliance – Business impact of the recommendations
+# University Campus Alliance – Business impact of the recommendations
 
 Figures come from `analysis.v_enrolments`, `analysis.v_module_kpis` and `analysis.v_student_risk`.
 Effort figures (hours) are **planning assumptions**, stated so the Board can change them.

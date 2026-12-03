@@ -1,5 +1,5 @@
 -- =====================================================================
--- Dublin Campus Alliance - Data quality: measured BEFORE and AFTER the ETL
+-- University Campus Alliance - Data quality: measured BEFORE and AFTER the ETL
 -- Owner: Guilherme
 -- Run after 21_etl.sql (needs integration views and the dw tables).
 -- One row per data quality check: how many problems in the member
