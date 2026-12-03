@@ -1,0 +1,7 @@
+group_id,group_name,schedule_time,location,semester,module_id,professor_id
+1,DA-GRP-A,Mon 18:00-21:00,Room L101,AUT26,1,1
+2,DA-GRP-B,Wed 18:00-21:00,Room L102,SPR27,2,2
+3,CS-GRP-A,Tue 10:00-13:00,Lab L204,SUM27,3,2
+4,FIN-GRP-A,Thu 14:00-17:00,Room G301,AUT27,4,3
+5,ECON-GRP-A,Fri 09:00-12:00,Room G105,SPR28,5,4
+6,DIG-GRP-A,Mon 14:00-17:00,Studio M12,SUM28,6,5

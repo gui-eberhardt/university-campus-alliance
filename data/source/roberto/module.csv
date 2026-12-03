@@ -1,0 +1,10 @@
+module_id,course_id,module_name,hours
+1,1,Python Basics,40
+2,1,Functions and Data,35
+3,2,Relational Model,30
+4,2,SQL Queries,40
+5,3,Query Optimization,35
+6,4,Introduction to Business,30
+7,5,Digital Marketing,35
+8,6,Layout and Typography,40
+9,7,Descriptive Statistics,35

@@ -1,0 +1,6 @@
+professor_id,first_name,last_name,email,department_id
+1,Aoife,Murphy,aoife.murphy@dublinuni.example,1
+2,Liam,OConnor,liam.oconnor@dublinuni.example,1
+3,Ciara,Byrne,ciara.byrne@dublinuni.example,2
+4,Declan,Walsh,declan.walsh@dublinuni.example,2
+5,Niamh,Kelly,niamh.kelly@dublinuni.example,3

@@ -1,0 +1,7 @@
+module_id,module_code,module_name,course_id
+1,ANL106,Data Management and Databases,1
+2,ANL107,Statistical Programming in R,1
+3,CS201,Algorithms and Data Structures,2
+4,FIN301,Quantitative Risk Analysis,3
+5,ECON101,Microeconomics Principles,4
+6,DIG105,Visual Storytelling and UX,5

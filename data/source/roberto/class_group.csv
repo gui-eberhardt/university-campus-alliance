@@ -1,0 +1,12 @@
+group_id,module_id,professor_id,semester,schedule,location
+1,1,1,2025-S1,Mon 09:00-11:00,Room A101
+2,2,1,2025-S2,Tue 10:00-12:00,Room A102
+3,3,2,2025-S2,Wed 09:00-11:00,Room A103
+4,4,2,2025-S2,Thu 14:00-16:00,Lab A201
+5,5,2,2026-S1,Fri 09:00-11:00,Lab A202
+6,6,3,2025-S1,Mon 13:00-15:00,Room B101
+7,7,4,2025-S2,Tue 14:00-16:00,Room B102
+8,8,5,2025-S1,Wed 10:00-12:00,Studio C101
+9,9,6,2025-S1,Thu 09:00-11:00,Room D101
+10,1,2,2026-S1,Mon 09:00-11:00,Room A101
+11,6,4,2026-S1,Tue 09:00-11:00,Room B101

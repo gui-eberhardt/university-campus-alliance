@@ -1,0 +1,8 @@
+course_id,department_id,title,credits
+1,1,Programming Fundamentals,5
+2,1,Database Design,5
+3,1,Advanced Databases,5
+4,2,Business Basics,5
+5,2,Marketing Principles,5
+6,3,Graphic Design,5
+7,4,Statistics,5

@@ -1,0 +1,7 @@
+professor_id,department_id,first_name,last_name,email
+1,1,Aoife,Murphy,aoife.murphy@college.example
+2,1,Liam,Byrne,liam.byrne@college.example
+3,2,Sinead,Kelly,sinead.kelly@college.example
+4,2,Conor,Walsh,conor.walsh@college.example
+5,3,Niamh,Doyle,niamh.doyle@college.example
+6,4,Declan,Ryan,declan.ryan@college.example

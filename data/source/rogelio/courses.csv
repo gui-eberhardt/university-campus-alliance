@@ -1,0 +1,6 @@
+course_id,course_code,title,credits,department_id
+1,CS101,Introduction to Programming,6,1
+2,CS201,Databases,6,1
+3,CS301,Software Engineering,6,1
+4,MATH101,Calculus I,6,2
+5,BUS101,Principles of Management,4,3

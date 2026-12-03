@@ -1,0 +1,4 @@
+professor_id,first_name,last_name,email,department_id
+1,John,Smith,john.smith@ccd.example,1
+2,Mary,Jones,mary.jones@ccd.example,2
+3,David,Brown,david.brown@ccd.example,3

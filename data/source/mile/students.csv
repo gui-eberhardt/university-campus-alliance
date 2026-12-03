@@ -1,0 +1,21 @@
+student_id,student_code,student_firstname,student_lastname,email,phone_number,enrolled_date
+1,UDS001,Alex,Murphy,AlexMurphy.UDS001@university.example,353000159001,2026-09-01 09:01:00
+2,UDS002,Sofia,Kelly,SofiaKelly.UDS002@university.example,353000752002,2026-09-01 09:30:00
+3,UDS003,Ava,Brennan,AvaBrennan.UDS003@university.example,353000214016,2026-09-01 10:10:00
+4,UDS004,Jack,Fitzgerald,JackFitzgerald.UDS004@university.example,353000950015,2026-09-01 11:40:00
+5,UDS005,Ryan,Power,RyanPower.UDS005@university.example,353000012617,2026-09-02 09:00:00
+6,UDS006,Chloe,Campbell,ChloeCampbell.UDS006@university.example,353000014218,2026-09-03 09:00:00
+7,UDS007,Daniel,Byrne,DanielByrne.UDS007@university.example,353001560003,2026-09-03 10:15:00
+8,UDS008,Emma,Walsh,EmmaWalsh.UDS008@university.example,353000014704,2026-09-04 09:15:00
+9,UDS009,Noah,Ryan,NoahRyan.UDS009@university.example,353000126005,2026-09-04 11:55:00
+10,UDS010,Olivia,Doyle,OliviaDoyle.UDS010@university.example,353000125906,2026-09-05 08:58:00
+11,UDS011,Adam,Ward,AdamWard.UDS011@university.example,353001236519,2026-09-05 09:00:00
+12,UDS012,Ella,Collins,EllaCollins.UDS012@university.example,353000694020,2026-09-06 09:10:00
+13,UDS013,Lucas,McCarthy,LucasMcCarthy.UDS013@university.example,353001230007,2026-09-07 09:00:00
+14,UDS014,Mia,Gallagher,MiaGallagher.UDS014@university.example,353000125008,2026-09-08 09:30:00
+15,UDS015,Ethan,Reid,EthanReid.UDS015@university.example,353000054209,2026-09-09 11:25:00
+16,UDS016,Amelia,Moore,AmeliaMoore.UDS016@university.example,353000156010,2026-09-10 09:01:00
+17,UDS017,Leo,Quinn,LeoQuinn.UDS017@university.example,353000951011,2026-09-11 09:15:00
+18,UDS018,Grace,Clarke,GraceClarke.UDS018@university.example,353000550012,2026-09-11 10:00:00
+19,UDS019,Oscar,Dunne,OscarDunne.UDS019@university.example,353006590013,2026-09-11 11:30:00
+20,UDS020,Isla,Hayes,IslaHayes.UDS020@university.example,353000077014,2026-09-12 11:00:00

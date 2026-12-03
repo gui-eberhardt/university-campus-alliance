@@ -1,0 +1,7 @@
+registration_id,student_id,group_id,registration_date,status
+1,1,1,2026-09-18,Active
+2,2,2,2026-09-18,Active
+3,3,3,2026-09-19,Active
+4,4,4,2026-09-19,Active
+5,5,5,2026-09-20,Completed
+6,6,6,2026-09-20,Active

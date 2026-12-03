@@ -1,0 +1,6 @@
+course_id,course_code,title,credits,department_id
+1,HDIP-DA,Higher Diploma in Data Analytics,60,1
+2,BSC-CS,BSc in Computer Science,60,1
+3,MSC-FIN,MSc in Financial Technology,60,2
+4,BA-ECON,BA in Economics and Policy,60,2
+5,BA-DIG,BA in Digital Media,60,3

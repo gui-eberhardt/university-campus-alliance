@@ -1,0 +1,49 @@
+module_id,period_id,module_code,module_name,credits
+1,1,CS101,Programming Fundamentals,5
+2,1,CS102,Computer Systems,5
+3,1,CS103,Discrete Mathematics,5
+4,1,CS104,Introduction to Databases,5
+5,2,CS201,Object Oriented Programming,5
+6,2,CS202,Data Structures,5
+7,2,CS203,Web Development,5
+8,2,CS204,Database Design,5
+9,3,IT101,IT Fundamentals,5
+10,3,IT102,Networking Basics,5
+11,3,IT103,Operating Systems,5
+12,3,IT104,Technical Support,5
+13,4,IT201,Network Administration,5
+14,4,IT202,Cybersecurity Fundamentals,5
+15,4,IT203,Cloud Computing,5
+16,4,IT204,Systems Analysis,5
+17,5,PSY101,Introduction to Psychology,4
+18,5,PSY102,Developmental Psychology,4
+19,5,PSY103,Research Methods,4
+20,5,PSY104,Social Psychology,4
+21,6,PSY201,Cognitive Psychology,4
+22,6,PSY202,Psychological Assessment,4
+23,6,PSY203,Abnormal Psychology,4
+24,6,PSY204,Personality Psychology,4
+25,7,SOC101,Introduction to Sociology,4
+26,7,SOC102,Social Institutions,4
+27,7,SOC103,Sociological Research,4
+28,7,SOC104,Culture and Society,4
+29,8,SOC201,Social Inequality,4
+30,8,SOC202,Criminology,4
+31,8,SOC203,Community Studies,4
+32,8,SOC204,Contemporary Social Theory,4
+33,9,NUR101,Anatomy and Physiology,4
+34,9,NUR102,Nursing Fundamentals,4
+35,9,NUR103,Health and Safety,4
+36,9,NUR104,Patient Communication,4
+37,10,NUR201,Clinical Nursing,4
+38,10,NUR202,Pharmacology Basics,4
+39,10,NUR203,Medical Surgical Nursing,4
+40,10,NUR204,Community Health,4
+41,11,MED101,Human Anatomy,4
+42,11,MED102,Medical Biology,4
+43,11,MED103,Clinical Foundations,4
+44,11,MED104,Medical Ethics,4
+45,12,MED201,Physiology,4
+46,12,MED202,Pathology Fundamentals,4
+47,12,MED203,Clinical Skills,4
+48,12,MED204,Pharmacology,4

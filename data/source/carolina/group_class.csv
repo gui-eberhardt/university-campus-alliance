@@ -1,0 +1,7 @@
+group_id,day_week,locations,semester,capacity,start_time,end_time,modules_id,teacher_id
+1,Monday,Room A-101,2025-2,7,,,1,1
+2,Wednesday,Room A-102,2026-1,25,,,3,2
+3,Tuesday,Room B-201,2025-2,30,,,6,3
+4,Thursday,Room C-301,2025-2,35,,,8,4
+5,Friday,Room A-103,2026-2,25,,,4,1
+6,Monday,Room B-202,2026-1,30,,,7,3

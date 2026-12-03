@@ -1,0 +1,50 @@
+university_code,entity,source_table,source_columns,transformation
+CAR,course,subject,"subject_title, credits","""subject"" is the course level -> course_title"
+GUI,course,courses,"course_code, title",title -> course_title
+MIL,course,courses (via periods),"course_code, course_name",Module -> period -> course
+OSC,course,courses,course_name,No course code
+ROB,course,course,title,No course code
+ROG,course,courses,"course_code, title",Direct
+STE,course,courses,"course_code, title",Direct
+CAR,department,department,department_name,Direct
+GUI,department,departments,department_name,Direct
+MIL,department,departments,department_name,Direct
+OSC,department,departments,department_name,Direct
+ROB,department,department,dept_name,dept_name -> department_name
+ROG,department,departments,department_name,Direct
+STE,department,departments,department_name,Direct
+CAR,enrolment,registration,"registration_id, start_date",start_date -> registration_date; status derived from grade
+GUI,enrolment,registrations,"registration_id, registration_date, status","Status mapped: Registered->Enrolled, Dropped->Withdrawn"
+MIL,enrolment,student_group_registrations,"registration_id, registration_date, status","Status mapped: active->Enrolled, cancelled->Withdrawn; result_status ignored (always ""pending"")"
+OSC,enrolment,enrollments,"student_id + group_id, enrollment_date",No surrogate id: composite key used as source_enrolment_id
+ROB,enrolment,registration,"registration_id, registration_date",No status column: derived from grade
+ROG,enrolment,registrations,"registration_id, registration_date",No status column: derived from grade
+STE,enrolment,student_group_registrations,"registration_id, registration_date, status",Status mapped: Active/Registered->Enrolled
+CAR,grade,registration,grade,Grade stored on the registration
+GUI,grade,grades,"grade_value, grade_date","Separate 1:1 table, LEFT JOIN on registration_id"
+MIL,grade,student_group_registrations,grade,Grade stored on the registration
+OSC,grade,enrollments,grade,Grade 150 rejected (out of range)
+ROB,grade,registration,grade,Grade stored on the registration
+ROG,grade,registrations,grade,Grade stored on the registration
+STE,grade,grades,"grade_value (INTEGER), grade_date","INTEGER cast to NUMERIC(5,2)"
+CAR,module,modules,"modules_id, title",No module code
+GUI,module,modules,"module_code, title",title -> module_title
+MIL,module,modules,"module_code, module_name, credits",Module-level credits kept
+OSC,module,modules,module_name,No module code
+ROB,module,module,module_name,No module code; hours ignored (not credits)
+ROG,module,modules,"module_code, title, credits",Module-level credits kept
+STE,module,modules,"module_code, module_name",module_name -> module_title
+CAR,student,student,"student_id, first_name, last_name, email_address, enrollment_date",email_address -> email; date_birth not used (data minimisation)
+GUI,student,students,"student_id, first_name, last_name, email, enrollment_date",Direct
+MIL,student,students,"student_id, student_firstname, student_lastname, email, enrolled_date",Renamed columns; TIMESTAMP cut to DATE; phone_number not used
+OSC,student,students,"student_id, first_name, last_name, email",No enrolment date (NULL)
+ROB,student,student,"student_id, first_name, last_name, email, enrollment_date",Singular table name
+ROG,student,students,"student_id, first_name, last_name, email, enrollment_date",Direct
+STE,student,students,"student_id, first_name, last_name, email, enrollment_date",Direct
+CAR,term,group_class,semester,"""2025-2"" (Aug-Dec 2025) -> 2025-26 S1; ""2026-1"" -> 2025-26 S2"
+GUI,term,registration_periods,semester (via class_groups.period_id),"""2025-26 Semester 1"" -> 2025-26 S1"
+MIL,term,periods,"period_name, academic_year (via modules.period_id)","""Semester 1"" + 2026 -> 2026-27 S1"
+OSC,term,registration_period,semester (via enrollments.period_id),"""Autumn 2026"" -> 2026-27 S1"
+ROB,term,class_group,semester,"""2025-S1"" -> 2025-26 S1; ""2025-S2"" -> 2025-26 S2"
+ROG,term,class_groups,semester,"""2026-1"" (Jan-Jun) -> 2025-26 S2; ""2026-2"" -> 2026-27 S1"
+STE,term,class_groups,semester,"""AUT26"" -> 2026-27 S1; ""SPR27"" -> 2026-27 S2; ""SUM27"" -> 2026-27 SU"

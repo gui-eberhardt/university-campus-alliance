@@ -1,0 +1,8 @@
+module_id,module_code,title,credits,course_id
+1,CS101-M1,Python Basics,3,1
+2,CS101-M2,Control Structures,3,1
+3,CS201-M1,ER Modelling,3,2
+4,CS201-M2,SQL with PostgreSQL,3,2
+5,CS301-M1,Agile Methods,6,3
+6,MAT101-M1,Limits and Derivatives,6,4
+7,BUS101-M1,Management Foundations,4,5

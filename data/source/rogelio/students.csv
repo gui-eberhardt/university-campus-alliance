@@ -1,0 +1,11 @@
+student_id,first_name,last_name,email,enrollment_date
+1,Rafael,Torres,rafael.torres@uni.example,2026-01-15
+2,Maria,Lopez,maria.lopez@uni.example,2026-01-15
+3,Jose,Hernandez,jose.hernandez@uni.example,2026-01-15
+4,Ana,Castro,ana.castro@uni.example,2026-01-16
+5,Luis,Perez,luis.perez@uni.example,2026-01-16
+6,Elena,Morales,elena.morales@uni.example,2026-01-16
+7,Diego,Vargas,diego.vargas@uni.example,2026-01-17
+8,Paula,Rios,paula.rios@uni.example,2026-01-17
+9,Andres,Silva,andres.silva@uni.example,2026-01-18
+10,Camila,Reyes,camila.reyes@uni.example,2026-01-18

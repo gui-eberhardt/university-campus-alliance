@@ -1,0 +1,24 @@
+entity,attribute,data_type,description,alliance_rule
+university,university_code,CHAR(3),Short code of the member university,"Unique, upper case, assigned by the alliance (e.g. GUI)"
+university,university_name,VARCHAR(100),Display name of the member university,One row per member
+student,source_student_id,INTEGER,Student id in the member's own database,Only unique inside one university: always use with university_code
+student,student_key,CHAR(64),Pseudonymised student identifier,SHA-256 of university_code + source_student_id + secret salt (Part 3)
+student,first_name,VARCHAR(100),Student first name (personal data),Staging/integration only; never copied to the warehouse
+student,last_name,VARCHAR(100),Student last name (personal data),Staging/integration only; never copied to the warehouse
+student,email,VARCHAR(120),Student email (personal data),Staging/integration only; never copied to the warehouse
+student,enrolment_date,DATE,Date the student joined the university,Timestamps cut to DATE; NULL when the member does not record it
+module,module_code,VARCHAR(20),Module code,NULL allowed: 3 members have no module codes
+module,module_title,VARCHAR(150),Module name,Trimmed text
+module,module_credits,INTEGER,Credits of the module,Only where recorded at module level; not comparable across members
+course,course_code,VARCHAR(20),Course / programme code,NULL allowed: 3 members have no course codes
+course,course_title,VARCHAR(150),"Course / programme name (Carolina: ""subject"")",Trimmed text
+department,department_name,VARCHAR(100),Academic department or school,Trimmed text
+term,term_code,VARCHAR(15),Standard academic term,"Format YYYY-YY S1 | S2 | SU (Irish academic year, Sept to Aug), e.g. 2025-26 S1"
+term,academic_year,CHAR(7),Academic year,"Format YYYY-YY, e.g. 2025-26"
+term,semester,CHAR(2),Semester inside the academic year,"S1 = Sep-Dec, S2 = Jan-May, SU = summer"
+enrolment,source_enrolment_id,VARCHAR(30),Registration id in the member's database,"Text; Oscar has no id, so student_id-group_id is used"
+enrolment,registration_date,DATE,Date the student registered in the class group,DATE
+enrolment,enrolment_status,VARCHAR(10),Standard status of the registration,Enrolled | Completed | Withdrawn (mapped in status_map; derived from grade when missing)
+grade,grade_value,"NUMERIC(5,2)",Final mark of the registration,0 to 100; values outside the range are rejected; NULL = not graded yet
+grade,is_pass,BOOLEAN,Pass flag,TRUE when grade_value >= 40 (Irish pass mark)
+grade,grade_band,VARCHAR(10),Irish honours classification,First >=70 | 2:1 >=60 | 2:2 >=50 | Pass >=40 | Fail <40

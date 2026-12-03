@@ -1,0 +1,4 @@
+course_id,prerequisite_course_id
+1,2
+2,5
+3,4

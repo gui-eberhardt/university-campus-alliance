@@ -1,0 +1,12 @@
+student_id,first_name,last_name,date_birth,email_address,enrollment_date
+1,Ana,Garcia,2005-03-14,ana.garcia@students.example,2025-08-15
+2,Luis,Martinez,2004-11-02,luis.martinez@students.example,2025-08-15
+3,Maria,Lopez,2005-07-21,maria.lopez@students.example,2025-08-15
+4,Jorge,Sanchez,2004-01-30,jorge.sanchez@students.example,2025-08-15
+5,Sofia,Ramirez,2005-09-09,sofia.ramirez@students.example,2025-08-15
+6,Diego,Flores,2004-05-17,diego.flores@students.example,2025-08-15
+7,Valentina,Herrera,2005-12-05,valentina.herrera@students.example,2025-08-15
+8,Andres,Vargas,2004-08-25,andres.vargas@students.example,2025-08-15
+9,Camila,Ortiz,2005-02-11,camila.ortiz@students.example,2025-08-15
+10,Mateo,Rojas,2004-10-19,mateo.rojas@students.example,2025-08-15
+999,Maria,Gonzalez,2000-05-10,maria.test999@example.com,2026-09-01

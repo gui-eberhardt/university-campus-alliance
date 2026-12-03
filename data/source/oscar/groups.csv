@@ -1,0 +1,6 @@
+group_id,group_name,schedule,location,professor_id,module_id
+1,G1,Mon 09:00,Room A,1,1
+2,G2,Tue 10:00,Room B,1,2
+3,G3,Wed 11:00,Room C,2,3
+4,G4,Thu 12:00,Room D,3,1
+5,G5,Fri 13:00,Room E,2,2

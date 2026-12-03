@@ -1,0 +1,7 @@
+grade_id,registration_id,grade_value,grade_date,comments
+1,1,85,2026-11-10,Strong relational design and SQL queries
+2,2,72,2026-11-10,"Good statistical modeling, minor formatting issues"
+3,3,64,2026-11-11,Solid understanding of data structures
+4,4,91,2026-11-11,Excellent quantitative analysis
+5,5,55,2026-11-12,"Passed, needs improvement in elasticity concepts"
+6,6,78,2026-11-12,Creative prototype and clear user flow

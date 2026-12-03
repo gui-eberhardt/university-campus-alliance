@@ -1,0 +1,13 @@
+student_id,first_name,last_name,email
+1,Liam,O'Sullivan,liam.osullivan@mail.example
+2,Cian,Murphy,cian.murphy@mail.example
+3,Sean,Gallagher,sean.gallagher@mail.example
+4,Patrick,O'Brien,patrick.obrien@mail.example
+5,Student5,Last5,student5@ccd.example
+6,Student6,Last6,student6@ccd.example
+7,Student7,Last7,student7@ccd.example
+8,Student8,Last8,student8@ccd.example
+9,Student9,Last9,student9@ccd.example
+10,Student10,Last10,student10@ccd.example
+11,Test,Student,test12@student-test.example
+12,Test,Student,test12@student-test.example

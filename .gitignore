@@ -1,0 +1,32 @@
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# Temporary Office files
+~$*
+
+# Never commit: member database backups, raw exports and submission files
+*.backup
+*.dump
+*_backup.sql
+00_sources/
+raw/
+submission/
+*.zip
+
+# Never commit: secrets and local connection settings
+.env
+*.pgpass
+pgpass.conf
+servers.json
+
+# Tableau extracts and autosave (the .twbx already contains the extract)
+*.hyper
+~*.twbr
+*.tdsx
+
+# Group-only material (cover page with student numbers, speaker notes)
+group_only/
+*COVER_PAGE*

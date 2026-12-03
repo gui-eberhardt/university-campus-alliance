@@ -1,0 +1,9 @@
+professor_id,first_name,last_name,email,department_id
+1,Patrick,OBrien,patrick.obrien@college.example,1
+2,Helen,Murray,helen.murray@college.example,1
+3,Rajesh,Nair,rajesh.nair@college.example,1
+4,Carla,Mendes,carla.mendes@college.example,2
+5,Thomas,Keane,thomas.keane@college.example,2
+6,Fiona,Doherty,fiona.doherty@college.example,2
+7,Nadia,Farouk,nadia.farouk@college.example,3
+8,Stephen,Lowe,stephen.lowe@college.example,3
