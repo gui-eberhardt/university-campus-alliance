@@ -1,0 +1,21 @@
+university_name,term_code,term_sort,enrolments,graded,avg_grade,pass_rate_pct,disclosure
+Carolina University,2025-26 S1,20251,16,16,83.8,100.0,Shown
+Guilherme University,2025-26 S1,20251,64,61,70.1,86.9,Shown
+Roberto University,2025-26 S1,20251,12,12,74.2,100.0,Shown
+Carolina University,2025-26 S2,20252,8,8,86.4,100.0,Shown
+Guilherme University,2025-26 S2,20252,35,35,67.3,88.6,Shown
+Roberto University,2025-26 S2,20252,11,11,78.0,100.0,Shown
+Rogelio University,2025-26 S2,20252,13,13,80.8,100.0,Shown
+Carolina University,2026-27 S1,20261,3,0,,,Suppressed (< 5 graded)
+Guilherme University,2026-27 S1,20261,76,0,,,Suppressed (< 5 graded)
+Mile University,2026-27 S1,20261,20,20,79.3,100.0,Shown
+Oscar University,2026-27 S1,20261,20,20,78.0,100.0,Shown
+Roberto University,2026-27 S1,20261,10,0,,,Suppressed (< 5 graded)
+Rogelio University,2026-27 S1,20261,10,0,,,Suppressed (< 5 graded)
+Stephanie University,2026-27 S1,20261,1,1,,,Suppressed (< 5 graded)
+Mile University,2026-27 S2,20262,20,7,87.9,100.0,Shown
+Stephanie University,2026-27 S2,20262,1,1,,,Suppressed (< 5 graded)
+Stephanie University,2026-27 SU,20263,1,1,,,Suppressed (< 5 graded)
+Stephanie University,2027-28 S1,20271,1,1,,,Suppressed (< 5 graded)
+Stephanie University,2027-28 S2,20272,1,1,,,Suppressed (< 5 graded)
+Stephanie University,2027-28 SU,20273,1,1,,,Suppressed (< 5 graded)

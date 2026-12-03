@@ -1,0 +1,325 @@
+university_code,university_name,department_name,subject_area,course_title,module_code,module_title,term_code,academic_year,semester_name,term_sort,student_ref,enrolment_status,is_graded,grade_value,is_pass,grade_band,is_fail,is_borderline,is_withdrawn
+CAR,Carolina University,Business Administration,Business,Financial Accounting,-,Balance Sheets,2025-26 S1,2025-26,Autumn,20251,260e56d6d1,Completed,1,74.00,1,First,0,0,0
+CAR,Carolina University,Business Administration,Business,Financial Accounting,-,Balance Sheets,2025-26 S1,2025-26,Autumn,20251,8527fc7c1e,Completed,1,80.00,1,First,0,0,0
+CAR,Carolina University,Business Administration,Business,Financial Accounting,-,Balance Sheets,2025-26 S1,2025-26,Autumn,20251,4bd8d91db6,Completed,1,90.50,1,First,0,0,0
+CAR,Carolina University,Business Administration,Business,Financial Accounting,-,Balance Sheets,2025-26 S1,2025-26,Autumn,20251,9867efd104,Completed,1,86.75,1,First,0,0,0
+CAR,Carolina University,Mathematics,Maths & Science,Calculus I,-,Limits and Derivatives,2025-26 S1,2025-26,Autumn,20251,7ca3c252ff,Completed,1,84.00,1,First,0,0,0
+CAR,Carolina University,Mathematics,Maths & Science,Calculus I,-,Limits and Derivatives,2025-26 S1,2025-26,Autumn,20251,260e56d6d1,Completed,1,72.50,1,First,0,0,0
+CAR,Carolina University,Mathematics,Maths & Science,Calculus I,-,Limits and Derivatives,2025-26 S1,2025-26,Autumn,20251,94a67780ab,Completed,1,89.00,1,First,0,0,0
+CAR,Carolina University,Mathematics,Maths & Science,Calculus I,-,Limits and Derivatives,2025-26 S1,2025-26,Autumn,20251,4cfb68ec06,Completed,1,76.50,1,First,0,0,0
+CAR,Carolina University,Mathematics,Maths & Science,Calculus I,-,Limits and Derivatives,2025-26 S1,2025-26,Autumn,20251,4bd8d91db6,Completed,1,93.25,1,First,0,0,0
+CAR,Carolina University,Computer Science,Computing,Introduction to Programming,-,Programming Basics,2025-26 S1,2025-26,Autumn,20251,a768e645df,Completed,1,85.50,1,First,0,0,0
+CAR,Carolina University,Computer Science,Computing,Introduction to Programming,-,Programming Basics,2025-26 S1,2025-26,Autumn,20251,a3885fac11,Completed,1,78.25,1,First,0,0,0
+CAR,Carolina University,Computer Science,Computing,Introduction to Programming,-,Programming Basics,2025-26 S1,2025-26,Autumn,20251,94a67780ab,Completed,1,92.00,1,First,0,0,0
+CAR,Carolina University,Computer Science,Computing,Introduction to Programming,-,Programming Basics,2025-26 S1,2025-26,Autumn,20251,4cfb68ec06,Completed,1,95.50,1,First,0,0,0
+CAR,Carolina University,Computer Science,Computing,Introduction to Programming,-,Programming Basics,2025-26 S1,2025-26,Autumn,20251,8527fc7c1e,Completed,1,70.00,1,First,0,0,0
+CAR,Carolina University,Computer Science,Computing,Introduction to Programming,-,Programming Basics,2025-26 S1,2025-26,Autumn,20251,9867efd104,Completed,1,81.75,1,First,0,0,0
+CAR,Carolina University,Computer Science,Computing,Introduction to Programming,-,Programming Basics,2025-26 S1,2025-26,Autumn,20251,d97ed89dd0,Completed,1,92.00,1,First,0,0,0
+CAR,Carolina University,Computer Science,Computing,Data Structures,-,Lists and Trees,2025-26 S2,2025-26,Spring,20252,a3885fac11,Completed,1,79.50,1,First,0,0,0
+CAR,Carolina University,Computer Science,Computing,Data Structures,-,Lists and Trees,2025-26 S2,2025-26,Spring,20252,a768e645df,Completed,1,87.50,1,First,0,0,0
+CAR,Carolina University,Computer Science,Computing,Data Structures,-,Lists and Trees,2025-26 S2,2025-26,Spring,20252,d97ed89dd0,Completed,1,83.25,1,First,0,0,0
+CAR,Carolina University,Computer Science,Computing,Data Structures,-,Lists and Trees,2025-26 S2,2025-26,Spring,20252,94a67780ab,Completed,1,94.00,1,First,0,0,0
+CAR,Carolina University,Mathematics,Maths & Science,Linear Algebra,-,Vector Spaces,2025-26 S2,2025-26,Spring,20252,4cfb68ec06,Completed,1,82.50,1,First,0,0,0
+CAR,Carolina University,Mathematics,Maths & Science,Linear Algebra,-,Vector Spaces,2025-26 S2,2025-26,Spring,20252,7ca3c252ff,Completed,1,77.75,1,First,0,0,0
+CAR,Carolina University,Mathematics,Maths & Science,Linear Algebra,-,Vector Spaces,2025-26 S2,2025-26,Spring,20252,94a67780ab,Completed,1,91.00,1,First,0,0,0
+CAR,Carolina University,Mathematics,Maths & Science,Linear Algebra,-,Vector Spaces,2025-26 S2,2025-26,Spring,20252,4bd8d91db6,Completed,1,96.00,1,First,0,0,0
+CAR,Carolina University,Computer Science,Computing,Databases,-,Relational Model,2026-27 S1,2026-27,Autumn,20261,a768e645df,Enrolled,0,,,,0,0,0
+CAR,Carolina University,Computer Science,Computing,Databases,-,Relational Model,2026-27 S1,2026-27,Autumn,20261,a3885fac11,Enrolled,0,,,,0,0,0
+CAR,Carolina University,Computer Science,Computing,Databases,-,Relational Model,2026-27 S1,2026-27,Autumn,20261,94a67780ab,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-DB1,Database Systems,2025-26 S1,2025-26,Autumn,20251,9db7a91223,Completed,1,88.00,1,First,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-DB1,Database Systems,2025-26 S1,2025-26,Autumn,20251,4cc6dcc533,Completed,1,65.00,1,2:1,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-DB1,Database Systems,2025-26 S1,2025-26,Autumn,20251,882e37d0b8,Completed,1,67.25,1,2:1,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-DB1,Database Systems,2025-26 S1,2025-26,Autumn,20251,6c4f4ef5a0,Completed,1,75.00,1,First,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-DB1,Database Systems,2025-26 S1,2025-26,Autumn,20251,45de90f2a8,Completed,1,67.50,1,2:1,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-DB1,Database Systems,2025-26 S1,2025-26,Autumn,20251,6943529170,Completed,1,81.00,1,First,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-DB1,Database Systems,2025-26 S1,2025-26,Autumn,20251,18b6b89f60,Completed,1,70.25,1,First,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-DB1,Database Systems,2025-26 S1,2025-26,Autumn,20251,ce8d225ba1,Withdrawn,0,,,,0,0,1
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-DB1,Database Systems,2025-26 S1,2025-26,Autumn,20251,5330e8bb21,Completed,1,76.25,1,First,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-DB1,Database Systems,2025-26 S1,2025-26,Autumn,20251,0ef40a41b9,Completed,1,35.75,0,Fail,1,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-DB1,Database Systems,2025-26 S1,2025-26,Autumn,20251,99877b36b1,Withdrawn,0,,,,0,0,1
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-DB1,Database Systems,2025-26 S1,2025-26,Autumn,20251,ce1d8dcbdb,Completed,1,85.50,1,First,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-DB1,Database Systems,2025-26 S1,2025-26,Autumn,20251,d368866693,Completed,1,67.75,1,2:1,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-DB1,Database Systems,2025-26 S1,2025-26,Autumn,20251,8192b61fe0,Completed,1,90.75,1,First,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-MGT1,Principles of Management,2025-26 S1,2025-26,Autumn,20251,03f6ee7d2c,Completed,1,65.50,1,2:1,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-MGT1,Principles of Management,2025-26 S1,2025-26,Autumn,20251,62b8964b5d,Completed,1,36.00,0,Fail,1,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-MGT1,Principles of Management,2025-26 S1,2025-26,Autumn,20251,471598b626,Completed,1,81.50,1,First,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-MGT1,Principles of Management,2025-26 S1,2025-26,Autumn,20251,e529b3332e,Completed,1,34.50,0,Fail,1,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-MGT1,Principles of Management,2025-26 S1,2025-26,Autumn,20251,ba27f33de8,Completed,1,38.25,0,Fail,1,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-MGT1,Principles of Management,2025-26 S1,2025-26,Autumn,20251,a81f75d4bf,Completed,1,96.00,1,First,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-MGT1,Principles of Management,2025-26 S1,2025-26,Autumn,20251,59b80ef08c,Completed,1,70.75,1,First,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-MGT1,Principles of Management,2025-26 S1,2025-26,Autumn,20251,3517ea9601,Completed,1,88.75,1,First,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-MGT1,Principles of Management,2025-26 S1,2025-26,Autumn,20251,c8e495366e,Completed,1,63.50,1,2:1,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-MGT1,Principles of Management,2025-26 S1,2025-26,Autumn,20251,5565ec099f,Completed,1,31.75,0,Fail,1,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-MGT1,Principles of Management,2025-26 S1,2025-26,Autumn,20251,bf92ec0d09,Completed,1,86.50,1,First,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-MGT1,Principles of Management,2025-26 S1,2025-26,Autumn,20251,bb32b5e132,Completed,1,67.00,1,2:1,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-MGT1,Principles of Management,2025-26 S1,2025-26,Autumn,20251,2e11c857de,Completed,1,77.50,1,First,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-MGT1,Principles of Management,2025-26 S1,2025-26,Autumn,20251,a704cc19a8,Completed,1,95.25,1,First,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-MGT1,Principles of Management,2025-26 S1,2025-26,Autumn,20251,adf2c69131,Completed,1,83.25,1,First,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-MGT1,Principles of Management,2025-26 S1,2025-26,Autumn,20251,3a1aa8cfe2,Completed,1,68.75,1,2:1,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-MGT1,Principles of Management,2025-26 S1,2025-26,Autumn,20251,ff2d7074f2,Completed,1,80.00,1,First,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-MGT1,Principles of Management,2025-26 S1,2025-26,Autumn,20251,65529d5123,Completed,1,73.00,1,First,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-PROG1,Programming Fundamentals,2025-26 S1,2025-26,Autumn,20251,9db7a91223,Completed,1,71.75,1,First,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-PROG1,Programming Fundamentals,2025-26 S1,2025-26,Autumn,20251,99877b36b1,Completed,1,80.25,1,First,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-PROG1,Programming Fundamentals,2025-26 S1,2025-26,Autumn,20251,ce1d8dcbdb,Completed,1,70.50,1,First,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-PROG1,Programming Fundamentals,2025-26 S1,2025-26,Autumn,20251,d368866693,Completed,1,66.25,1,2:1,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-PROG1,Programming Fundamentals,2025-26 S1,2025-26,Autumn,20251,8192b61fe0,Completed,1,86.50,1,First,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-PROG1,Programming Fundamentals,2025-26 S1,2025-26,Autumn,20251,4cc6dcc533,Completed,1,85.75,1,First,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-PROG1,Programming Fundamentals,2025-26 S1,2025-26,Autumn,20251,882e37d0b8,Completed,1,57.50,1,2:2,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-PROG1,Programming Fundamentals,2025-26 S1,2025-26,Autumn,20251,6c4f4ef5a0,Completed,1,55.25,1,2:2,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-PROG1,Programming Fundamentals,2025-26 S1,2025-26,Autumn,20251,45de90f2a8,Completed,1,72.50,1,First,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-PROG1,Programming Fundamentals,2025-26 S1,2025-26,Autumn,20251,6943529170,Completed,1,38.50,0,Fail,1,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-PROG1,Programming Fundamentals,2025-26 S1,2025-26,Autumn,20251,18b6b89f60,Completed,1,81.25,1,First,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-PROG1,Programming Fundamentals,2025-26 S1,2025-26,Autumn,20251,ce8d225ba1,Completed,1,80.00,1,First,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-PROG1,Programming Fundamentals,2025-26 S1,2025-26,Autumn,20251,5330e8bb21,Completed,1,96.25,1,First,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-PROG1,Programming Fundamentals,2025-26 S1,2025-26,Autumn,20251,0ef40a41b9,Completed,1,65.25,1,2:1,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-STAT1,Statistics,2025-26 S1,2025-26,Autumn,20251,bb32b5e132,Completed,1,72.50,1,First,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-STAT1,Statistics,2025-26 S1,2025-26,Autumn,20251,3517ea9601,Completed,1,62.75,1,2:1,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-STAT1,Statistics,2025-26 S1,2025-26,Autumn,20251,59b80ef08c,Completed,1,82.25,1,First,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-STAT1,Statistics,2025-26 S1,2025-26,Autumn,20251,a81f75d4bf,Completed,1,60.00,1,2:1,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-STAT1,Statistics,2025-26 S1,2025-26,Autumn,20251,e529b3332e,Completed,1,77.75,1,First,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-STAT1,Statistics,2025-26 S1,2025-26,Autumn,20251,471598b626,Withdrawn,0,,,,0,0,1
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-STAT1,Statistics,2025-26 S1,2025-26,Autumn,20251,62b8964b5d,Completed,1,65.50,1,2:1,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-STAT1,Statistics,2025-26 S1,2025-26,Autumn,20251,03f6ee7d2c,Completed,1,70.50,1,First,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-STAT1,Statistics,2025-26 S1,2025-26,Autumn,20251,65529d5123,Completed,1,52.25,1,2:2,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-STAT1,Statistics,2025-26 S1,2025-26,Autumn,20251,ba27f33de8,Completed,1,84.25,1,First,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-STAT1,Statistics,2025-26 S1,2025-26,Autumn,20251,5565ec099f,Completed,1,33.25,0,Fail,1,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-STAT1,Statistics,2025-26 S1,2025-26,Autumn,20251,bf92ec0d09,Completed,1,39.00,0,Fail,1,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-STAT1,Statistics,2025-26 S1,2025-26,Autumn,20251,2e11c857de,Completed,1,74.50,1,First,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-STAT1,Statistics,2025-26 S1,2025-26,Autumn,20251,c8e495366e,Completed,1,80.50,1,First,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-STAT1,Statistics,2025-26 S1,2025-26,Autumn,20251,a704cc19a8,Completed,1,62.75,1,2:1,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-STAT1,Statistics,2025-26 S1,2025-26,Autumn,20251,adf2c69131,Completed,1,81.75,1,First,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-STAT1,Statistics,2025-26 S1,2025-26,Autumn,20251,3a1aa8cfe2,Completed,1,84.50,1,First,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-STAT1,Statistics,2025-26 S1,2025-26,Autumn,20251,ff2d7074f2,Completed,1,77.25,1,First,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-ETH1,Business Ethics,2025-26 S2,2025-26,Spring,20252,bf92ec0d09,Completed,1,52.00,1,2:2,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-ETH1,Business Ethics,2025-26 S2,2025-26,Spring,20252,5565ec099f,Completed,1,71.25,1,First,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-ETH1,Business Ethics,2025-26 S2,2025-26,Spring,20252,c8e495366e,Completed,1,61.00,1,2:1,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-ETH1,Business Ethics,2025-26 S2,2025-26,Spring,20252,3517ea9601,Completed,1,69.75,1,2:1,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-ETH1,Business Ethics,2025-26 S2,2025-26,Spring,20252,59b80ef08c,Completed,1,84.25,1,First,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-ETH1,Business Ethics,2025-26 S2,2025-26,Spring,20252,a81f75d4bf,Completed,1,79.50,1,First,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-ETH1,Business Ethics,2025-26 S2,2025-26,Spring,20252,e529b3332e,Completed,1,37.50,0,Fail,1,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-ETH1,Business Ethics,2025-26 S2,2025-26,Spring,20252,471598b626,Completed,1,69.50,1,2:1,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-ETH1,Business Ethics,2025-26 S2,2025-26,Spring,20252,ba27f33de8,Completed,1,69.25,1,2:1,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-ETH1,Business Ethics,2025-26 S2,2025-26,Spring,20252,62b8964b5d,Completed,1,67.50,1,2:1,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-ETH1,Business Ethics,2025-26 S2,2025-26,Spring,20252,03f6ee7d2c,Completed,1,61.00,1,2:1,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-ETH1,Business Ethics,2025-26 S2,2025-26,Spring,20252,65529d5123,Completed,1,75.00,1,First,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-ETH1,Business Ethics,2025-26 S2,2025-26,Spring,20252,ff2d7074f2,Completed,1,79.00,1,First,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-ETH1,Business Ethics,2025-26 S2,2025-26,Spring,20252,3a1aa8cfe2,Completed,1,29.50,0,Fail,1,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-ETH1,Business Ethics,2025-26 S2,2025-26,Spring,20252,adf2c69131,Completed,1,74.00,1,First,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-ETH1,Business Ethics,2025-26 S2,2025-26,Spring,20252,a704cc19a8,Completed,1,64.50,1,2:1,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-ETH1,Business Ethics,2025-26 S2,2025-26,Spring,20252,2e11c857de,Completed,1,66.00,1,2:1,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-ETH1,Business Ethics,2025-26 S2,2025-26,Spring,20252,bb32b5e132,Completed,1,64.75,1,2:1,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-DB1,Database Systems,2025-26 S2,2025-26,Spring,20252,ce8d225ba1,Completed,1,74.25,1,First,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-DB1,Database Systems,2025-26 S2,2025-26,Spring,20252,99877b36b1,Completed,1,70.50,1,First,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-STAT1,Statistics,2025-26 S2,2025-26,Spring,20252,882e37d0b8,Completed,1,73.00,1,First,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-STAT1,Statistics,2025-26 S2,2025-26,Spring,20252,4cc6dcc533,Completed,1,67.00,1,2:1,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-STAT1,Statistics,2025-26 S2,2025-26,Spring,20252,471598b626,Completed,1,68.50,1,2:1,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-STAT1,Statistics,2025-26 S2,2025-26,Spring,20252,99877b36b1,Completed,1,36.75,0,Fail,1,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-STAT1,Statistics,2025-26 S2,2025-26,Spring,20252,ce1d8dcbdb,Completed,1,69.00,1,2:1,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-STAT1,Statistics,2025-26 S2,2025-26,Spring,20252,0ef40a41b9,Completed,1,74.50,1,First,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-STAT1,Statistics,2025-26 S2,2025-26,Spring,20252,9db7a91223,Completed,1,59.75,1,2:2,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-STAT1,Statistics,2025-26 S2,2025-26,Spring,20252,d368866693,Completed,1,84.50,1,First,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-STAT1,Statistics,2025-26 S2,2025-26,Spring,20252,8192b61fe0,Completed,1,95.25,1,First,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-STAT1,Statistics,2025-26 S2,2025-26,Spring,20252,5330e8bb21,Completed,1,87.75,1,First,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-STAT1,Statistics,2025-26 S2,2025-26,Spring,20252,ce8d225ba1,Completed,1,78.75,1,First,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-STAT1,Statistics,2025-26 S2,2025-26,Spring,20252,18b6b89f60,Completed,1,66.25,1,2:1,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-STAT1,Statistics,2025-26 S2,2025-26,Spring,20252,45de90f2a8,Completed,1,67.75,1,2:1,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-STAT1,Statistics,2025-26 S2,2025-26,Spring,20252,6943529170,Completed,1,74.25,1,First,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-STAT1,Statistics,2025-26 S2,2025-26,Spring,20252,6c4f4ef5a0,Completed,1,32.50,0,Fail,1,0,0
+GUI,Guilherme University,School of Marketing and Communications,Business,BA in Digital Marketing,DM-ETH1,Business Ethics,2026-27 S1,2026-27,Autumn,20261,2e11c857de,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Marketing and Communications,Business,BA in Digital Marketing,DM-ETH1,Business Ethics,2026-27 S1,2026-27,Autumn,20261,bb32b5e132,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Marketing and Communications,Business,BA in Digital Marketing,DM-ETH1,Business Ethics,2026-27 S1,2026-27,Autumn,20261,62b8964b5d,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Marketing and Communications,Business,BA in Digital Marketing,DM-ETH1,Business Ethics,2026-27 S1,2026-27,Autumn,20261,c8e495366e,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Marketing and Communications,Business,BA in Digital Marketing,DM-ETH1,Business Ethics,2026-27 S1,2026-27,Autumn,20261,03f6ee7d2c,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Marketing and Communications,Business,BA in Digital Marketing,DM-ETH1,Business Ethics,2026-27 S1,2026-27,Autumn,20261,3517ea9601,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Accounting,ACC-ETH1,Business Ethics,2026-27 S1,2026-27,Autumn,20261,a704cc19a8,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Accounting,ACC-ETH1,Business Ethics,2026-27 S1,2026-27,Autumn,20261,65529d5123,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Accounting,ACC-ETH1,Business Ethics,2026-27 S1,2026-27,Autumn,20261,59b80ef08c,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Accounting,ACC-ETH1,Business Ethics,2026-27 S1,2026-27,Autumn,20261,adf2c69131,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Accounting,ACC-ETH1,Business Ethics,2026-27 S1,2026-27,Autumn,20261,ba27f33de8,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Accounting,ACC-ETH1,Business Ethics,2026-27 S1,2026-27,Autumn,20261,a81f75d4bf,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Data Analytics,DA-VIS1,Data Visualisation,2026-27 S1,2026-27,Autumn,20261,0ef40a41b9,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Data Analytics,DA-VIS1,Data Visualisation,2026-27 S1,2026-27,Autumn,20261,4cc6dcc533,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Data Analytics,DA-VIS1,Data Visualisation,2026-27 S1,2026-27,Autumn,20261,882e37d0b8,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Data Analytics,DA-VIS1,Data Visualisation,2026-27 S1,2026-27,Autumn,20261,6c4f4ef5a0,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Data Analytics,DA-VIS1,Data Visualisation,2026-27 S1,2026-27,Autumn,20261,45de90f2a8,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Data Analytics,DA-VIS1,Data Visualisation,2026-27 S1,2026-27,Autumn,20261,5330e8bb21,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Data Analytics,DA-VIS1,Data Visualisation,2026-27 S1,2026-27,Autumn,20261,9db7a91223,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Data Analytics,DA-VIS1,Data Visualisation,2026-27 S1,2026-27,Autumn,20261,99877b36b1,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Marketing and Communications,Business,BA in Digital Marketing,DM-VIS1,Data Visualisation,2026-27 S1,2026-27,Autumn,20261,3517ea9601,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Marketing and Communications,Business,BA in Digital Marketing,DM-VIS1,Data Visualisation,2026-27 S1,2026-27,Autumn,20261,03f6ee7d2c,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Marketing and Communications,Business,BA in Digital Marketing,DM-VIS1,Data Visualisation,2026-27 S1,2026-27,Autumn,20261,2e11c857de,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Marketing and Communications,Business,BA in Digital Marketing,DM-VIS1,Data Visualisation,2026-27 S1,2026-27,Autumn,20261,c8e495366e,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Marketing and Communications,Business,BA in Digital Marketing,DM-VIS1,Data Visualisation,2026-27 S1,2026-27,Autumn,20261,62b8964b5d,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Marketing and Communications,Business,BA in Digital Marketing,DM-VIS1,Data Visualisation,2026-27 S1,2026-27,Autumn,20261,bb32b5e132,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Data Analytics,DA-DB1,Database Systems,2026-27 S1,2026-27,Autumn,20261,4cc6dcc533,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Data Analytics,DA-DB1,Database Systems,2026-27 S1,2026-27,Autumn,20261,6c4f4ef5a0,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Data Analytics,DA-DB1,Database Systems,2026-27 S1,2026-27,Autumn,20261,45de90f2a8,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Data Analytics,DA-DB1,Database Systems,2026-27 S1,2026-27,Autumn,20261,5330e8bb21,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Data Analytics,DA-DB1,Database Systems,2026-27 S1,2026-27,Autumn,20261,0ef40a41b9,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Data Analytics,DA-DB1,Database Systems,2026-27 S1,2026-27,Autumn,20261,9db7a91223,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Data Analytics,DA-DB1,Database Systems,2026-27 S1,2026-27,Autumn,20261,99877b36b1,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-DB1,Database Systems,2026-27 S1,2026-27,Autumn,20261,da69184e7b,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-DB1,Database Systems,2026-27 S1,2026-27,Autumn,20261,c385f5fc15,Withdrawn,0,,,,0,0,1
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-DB1,Database Systems,2026-27 S1,2026-27,Autumn,20261,f8b36d412c,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-DB1,Database Systems,2026-27 S1,2026-27,Autumn,20261,b052299156,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Data Analytics,DA-DB1,Database Systems,2026-27 S1,2026-27,Autumn,20261,882e37d0b8,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Marketing and Communications,Business,BA in Digital Marketing,DM-STR1,Digital Marketing Strategy,2026-27 S1,2026-27,Autumn,20261,62b8964b5d,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Marketing and Communications,Business,BA in Digital Marketing,DM-STR1,Digital Marketing Strategy,2026-27 S1,2026-27,Autumn,20261,bb32b5e132,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Marketing and Communications,Business,BA in Digital Marketing,DM-STR1,Digital Marketing Strategy,2026-27 S1,2026-27,Autumn,20261,2e11c857de,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Marketing and Communications,Business,BA in Digital Marketing,DM-STR1,Digital Marketing Strategy,2026-27 S1,2026-27,Autumn,20261,03f6ee7d2c,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Marketing and Communications,Business,BA in Digital Marketing,DM-STR1,Digital Marketing Strategy,2026-27 S1,2026-27,Autumn,20261,c8e495366e,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Marketing and Communications,Business,BA in Digital Marketing,DM-STR1,Digital Marketing Strategy,2026-27 S1,2026-27,Autumn,20261,3517ea9601,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Accounting,ACC-FIN1,Financial Accounting,2026-27 S1,2026-27,Autumn,20261,65529d5123,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Accounting,ACC-FIN1,Financial Accounting,2026-27 S1,2026-27,Autumn,20261,a704cc19a8,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Accounting,ACC-FIN1,Financial Accounting,2026-27 S1,2026-27,Autumn,20261,a81f75d4bf,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Accounting,ACC-FIN1,Financial Accounting,2026-27 S1,2026-27,Autumn,20261,ba27f33de8,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Accounting,ACC-FIN1,Financial Accounting,2026-27 S1,2026-27,Autumn,20261,adf2c69131,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Accounting,ACC-FIN1,Financial Accounting,2026-27 S1,2026-27,Autumn,20261,59b80ef08c,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-MGT1,Principles of Management,2026-27 S1,2026-27,Autumn,20261,3cbe4bab17,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-MGT1,Principles of Management,2026-27 S1,2026-27,Autumn,20261,4277fda24e,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-MGT1,Principles of Management,2026-27 S1,2026-27,Autumn,20261,76eec9edd1,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-MGT1,Principles of Management,2026-27 S1,2026-27,Autumn,20261,f0f67245d3,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-PROG1,Programming Fundamentals,2026-27 S1,2026-27,Autumn,20261,da69184e7b,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-PROG1,Programming Fundamentals,2026-27 S1,2026-27,Autumn,20261,b052299156,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-PROG1,Programming Fundamentals,2026-27 S1,2026-27,Autumn,20261,f8b36d412c,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Computer Science,CS-PROG1,Programming Fundamentals,2026-27 S1,2026-27,Autumn,20261,c385f5fc15,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Data Analytics,DA-STAT1,Statistics,2026-27 S1,2026-27,Autumn,20261,45de90f2a8,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Accounting,ACC-STAT1,Statistics,2026-27 S1,2026-27,Autumn,20261,a704cc19a8,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Accounting,ACC-STAT1,Statistics,2026-27 S1,2026-27,Autumn,20261,65529d5123,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Accounting,ACC-STAT1,Statistics,2026-27 S1,2026-27,Autumn,20261,59b80ef08c,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Accounting,ACC-STAT1,Statistics,2026-27 S1,2026-27,Autumn,20261,adf2c69131,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Accounting,ACC-STAT1,Statistics,2026-27 S1,2026-27,Autumn,20261,ba27f33de8,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Accounting,ACC-STAT1,Statistics,2026-27 S1,2026-27,Autumn,20261,a81f75d4bf,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-STAT1,Statistics,2026-27 S1,2026-27,Autumn,20261,3cbe4bab17,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-STAT1,Statistics,2026-27 S1,2026-27,Autumn,20261,4277fda24e,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-STAT1,Statistics,2026-27 S1,2026-27,Autumn,20261,76eec9edd1,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Business,Business,BA in Business,BUS-STAT1,Statistics,2026-27 S1,2026-27,Autumn,20261,f0f67245d3,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Data Analytics,DA-STAT1,Statistics,2026-27 S1,2026-27,Autumn,20261,4cc6dcc533,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Data Analytics,DA-STAT1,Statistics,2026-27 S1,2026-27,Autumn,20261,882e37d0b8,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Data Analytics,DA-STAT1,Statistics,2026-27 S1,2026-27,Autumn,20261,6c4f4ef5a0,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Data Analytics,DA-STAT1,Statistics,2026-27 S1,2026-27,Autumn,20261,5330e8bb21,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Data Analytics,DA-STAT1,Statistics,2026-27 S1,2026-27,Autumn,20261,0ef40a41b9,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Data Analytics,DA-STAT1,Statistics,2026-27 S1,2026-27,Autumn,20261,9db7a91223,Enrolled,0,,,,0,0,0
+GUI,Guilherme University,School of Computing,Computing,BSc in Data Analytics,DA-STAT1,Statistics,2026-27 S1,2026-27,Autumn,20261,99877b36b1,Enrolled,0,,,,0,0,0
+MIL,Mile University,Medical Sciences,Health,Nursing,NUR101,Anatomy and Physiology,2026-27 S1,2026-27,Autumn,20261,01b6e515f2,Completed,1,82.00,1,First,0,0,0
+MIL,Mile University,Medical Sciences,Health,Medicine,MED103,Clinical Foundations,2026-27 S1,2026-27,Autumn,20261,d2625d9bca,Completed,1,71.00,1,First,0,0,0
+MIL,Mile University,Technical Studies,Computing,Computer Science,CS102,Computer Systems,2026-27 S1,2026-27,Autumn,20261,bef3c40a7b,Completed,1,45.00,1,Pass,0,1,0
+MIL,Mile University,Social Sciences,Arts & Social Sciences,Psychology,PSY102,Developmental Psychology,2026-27 S1,2026-27,Autumn,20261,fefc249c0a,Completed,1,74.00,1,First,0,0,0
+MIL,Mile University,Technical Studies,Computing,Computer Science,CS103,Discrete Mathematics,2026-27 S1,2026-27,Autumn,20261,60e3dcb999,Completed,1,86.00,1,First,0,0,0
+MIL,Mile University,Medical Sciences,Health,Nursing,NUR103,Health and Safety,2026-27 S1,2026-27,Autumn,20261,64ab75569f,Completed,1,91.00,1,First,0,0,0
+MIL,Mile University,Medical Sciences,Health,Medicine,MED101,Human Anatomy,2026-27 S1,2026-27,Autumn,20261,4718d17a4e,Completed,1,76.00,1,First,0,0,0
+MIL,Mile University,Technical Studies,Computing,Information Technology,IT101,IT Fundamentals,2026-27 S1,2026-27,Autumn,20261,160e36ed17,Completed,1,78.00,1,First,0,0,0
+MIL,Mile University,Technical Studies,Computing,Computer Science,CS104,Introduction to Databases,2026-27 S1,2026-27,Autumn,20261,7381a97bad,Completed,1,75.00,1,First,0,0,0
+MIL,Mile University,Social Sciences,Arts & Social Sciences,Psychology,PSY101,Introduction to Psychology,2026-27 S1,2026-27,Autumn,20261,43ad10f4a5,Completed,1,80.00,1,First,0,0,0
+MIL,Mile University,Social Sciences,Arts & Social Sciences,Sociology,SOC101,Introduction to Sociology,2026-27 S1,2026-27,Autumn,20261,8597ab1403,Completed,1,77.00,1,First,0,0,0
+MIL,Mile University,Medical Sciences,Health,Medicine,MED102,Medical Biology,2026-27 S1,2026-27,Autumn,20261,0c50a25103,Completed,1,85.00,1,First,0,0,0
+MIL,Mile University,Technical Studies,Computing,Information Technology,IT102,Networking Basics,2026-27 S1,2026-27,Autumn,20261,0a593bd72a,Completed,1,83.00,1,First,0,0,0
+MIL,Mile University,Medical Sciences,Health,Nursing,NUR102,Nursing Fundamentals,2026-27 S1,2026-27,Autumn,20261,832f3e1f2e,Completed,1,88.00,1,First,0,0,0
+MIL,Mile University,Technical Studies,Computing,Information Technology,IT103,Operating Systems,2026-27 S1,2026-27,Autumn,20261,5cce2037cf,Completed,1,69.00,1,2:1,0,0,0
+MIL,Mile University,Technical Studies,Computing,Computer Science,CS101,Programming Fundamentals,2026-27 S1,2026-27,Autumn,20261,24efc90b4c,Completed,1,90.00,1,First,0,0,0
+MIL,Mile University,Social Sciences,Arts & Social Sciences,Psychology,PSY103,Research Methods,2026-27 S1,2026-27,Autumn,20261,eeea8af10f,Completed,1,87.00,1,First,0,0,0
+MIL,Mile University,Social Sciences,Arts & Social Sciences,Sociology,SOC102,Social Institutions,2026-27 S1,2026-27,Autumn,20261,0aa15cbc1f,Completed,1,84.00,1,First,0,0,0
+MIL,Mile University,Social Sciences,Arts & Social Sciences,Sociology,SOC103,Sociological Research,2026-27 S1,2026-27,Autumn,20261,15901193be,Completed,1,73.00,1,First,0,0,0
+MIL,Mile University,Technical Studies,Computing,Information Technology,IT104,Technical Support,2026-27 S1,2026-27,Autumn,20261,06dba33f83,Completed,1,92.00,1,First,0,0,0
+MIL,Mile University,Social Sciences,Arts & Social Sciences,Psychology,PSY203,Abnormal Psychology,2026-27 S2,2026-27,Spring,20262,eeea8af10f,Enrolled,0,,,,0,0,0
+MIL,Mile University,Medical Sciences,Health,Nursing,NUR201,Clinical Nursing,2026-27 S2,2026-27,Spring,20262,01b6e515f2,Enrolled,0,,,,0,0,0
+MIL,Mile University,Medical Sciences,Health,Medicine,MED203,Clinical Skills,2026-27 S2,2026-27,Spring,20262,d2625d9bca,Enrolled,0,,,,0,0,0
+MIL,Mile University,Technical Studies,Computing,Information Technology,IT203,Cloud Computing,2026-27 S2,2026-27,Spring,20262,5cce2037cf,Enrolled,0,,,,0,0,0
+MIL,Mile University,Social Sciences,Arts & Social Sciences,Psychology,PSY201,Cognitive Psychology,2026-27 S2,2026-27,Spring,20262,43ad10f4a5,Enrolled,0,,,,0,0,0
+MIL,Mile University,Social Sciences,Arts & Social Sciences,Sociology,SOC203,Community Studies,2026-27 S2,2026-27,Spring,20262,15901193be,Enrolled,0,,,,0,0,0
+MIL,Mile University,Social Sciences,Arts & Social Sciences,Sociology,SOC202,Criminology,2026-27 S2,2026-27,Spring,20262,0aa15cbc1f,Completed,1,90.00,1,First,0,0,0
+MIL,Mile University,Technical Studies,Computing,Information Technology,IT202,Cybersecurity Fundamentals,2026-27 S2,2026-27,Spring,20262,0a593bd72a,Completed,1,88.00,1,First,0,0,0
+MIL,Mile University,Technical Studies,Computing,Computer Science,CS202,Data Structures,2026-27 S2,2026-27,Spring,20262,bef3c40a7b,Enrolled,0,,,,0,0,0
+MIL,Mile University,Technical Studies,Computing,Computer Science,CS204,Database Design,2026-27 S2,2026-27,Spring,20262,7381a97bad,Enrolled,0,,,,0,0,0
+MIL,Mile University,Medical Sciences,Health,Nursing,NUR203,Medical Surgical Nursing,2026-27 S2,2026-27,Spring,20262,64ab75569f,Enrolled,0,,,,0,0,0
+MIL,Mile University,Technical Studies,Computing,Information Technology,IT201,Network Administration,2026-27 S2,2026-27,Spring,20262,160e36ed17,Enrolled,0,,,,0,0,0
+MIL,Mile University,Technical Studies,Computing,Computer Science,CS201,Object Oriented Programming,2026-27 S2,2026-27,Spring,20262,24efc90b4c,Enrolled,0,,,,0,0,0
+MIL,Mile University,Medical Sciences,Health,Medicine,MED202,Pathology Fundamentals,2026-27 S2,2026-27,Spring,20262,0c50a25103,Completed,1,93.00,1,First,0,0,0
+MIL,Mile University,Medical Sciences,Health,Nursing,NUR202,Pharmacology Basics,2026-27 S2,2026-27,Spring,20262,832f3e1f2e,Completed,1,79.00,1,First,0,0,0
+MIL,Mile University,Medical Sciences,Health,Medicine,MED201,Physiology,2026-27 S2,2026-27,Spring,20262,4718d17a4e,Enrolled,0,,,,0,0,0
+MIL,Mile University,Social Sciences,Arts & Social Sciences,Psychology,PSY202,Psychological Assessment,2026-27 S2,2026-27,Spring,20262,fefc249c0a,Completed,1,89.00,1,First,0,0,0
+MIL,Mile University,Social Sciences,Arts & Social Sciences,Sociology,SOC201,Social Inequality,2026-27 S2,2026-27,Spring,20262,8597ab1403,Enrolled,0,,,,0,0,0
+MIL,Mile University,Technical Studies,Computing,Information Technology,IT204,Systems Analysis,2026-27 S2,2026-27,Spring,20262,06dba33f83,Completed,1,85.00,1,First,0,0,0
+MIL,Mile University,Technical Studies,Computing,Computer Science,CS203,Web Development,2026-27 S2,2026-27,Spring,20262,60e3dcb999,Completed,1,91.00,1,First,0,0,0
+OSC,Oscar University,Computing,Computing,Software Development,-,Database Systems,2026-27 S1,2026-27,Autumn,20261,86dbca7716,Completed,1,83.00,1,First,0,0,0
+OSC,Oscar University,Computing,Computing,Software Development,-,Database Systems,2026-27 S1,2026-27,Autumn,20261,8ca137d9f0,Completed,1,85.00,1,First,0,0,0
+OSC,Oscar University,Computing,Computing,Software Development,-,Database Systems,2026-27 S1,2026-27,Autumn,20261,7916db935f,Completed,1,79.00,1,First,0,0,0
+OSC,Oscar University,Computing,Computing,Software Development,-,Database Systems,2026-27 S1,2026-27,Autumn,20261,d5a8964760,Completed,1,77.00,1,First,0,0,0
+OSC,Oscar University,Computing,Computing,Software Development,-,Database Systems,2026-27 S1,2026-27,Autumn,20261,b43709e77c,Completed,1,80.00,1,First,0,0,0
+OSC,Oscar University,Computing,Computing,Software Development,-,Database Systems,2026-27 S1,2026-27,Autumn,20261,293dd2e2f7,Completed,1,74.00,1,First,0,0,0
+OSC,Oscar University,Computing,Computing,Software Development,-,Database Systems,2026-27 S1,2026-27,Autumn,20261,af46c52946,Completed,1,78.00,1,First,0,0,0
+OSC,Oscar University,Computing,Computing,Software Development,-,Database Systems,2026-27 S1,2026-27,Autumn,20261,06707a38dc,Completed,1,72.00,1,First,0,0,0
+OSC,Oscar University,Business,Business,Business Management,-,Marketing Principles,2026-27 S1,2026-27,Autumn,20261,d5a8964760,Completed,1,82.00,1,First,0,0,0
+OSC,Oscar University,Business,Business,Business Management,-,Marketing Principles,2026-27 S1,2026-27,Autumn,20261,a7d149ceb5,Completed,1,76.00,1,First,0,0,0
+OSC,Oscar University,Business,Business,Business Management,-,Marketing Principles,2026-27 S1,2026-27,Autumn,20261,06707a38dc,Completed,1,77.00,1,First,0,0,0
+OSC,Oscar University,Business,Business,Business Management,-,Marketing Principles,2026-27 S1,2026-27,Autumn,20261,2383c33940,Completed,1,71.00,1,First,0,0,0
+OSC,Oscar University,Computing,Computing,Software Development,-,Programming Fundamentals,2026-27 S1,2026-27,Autumn,20261,2383c33940,Completed,1,76.00,1,First,0,0,0
+OSC,Oscar University,Computing,Computing,Software Development,-,Programming Fundamentals,2026-27 S1,2026-27,Autumn,20261,8ca137d9f0,Completed,1,80.00,1,First,0,0,0
+OSC,Oscar University,Computing,Computing,Software Development,-,Programming Fundamentals,2026-27 S1,2026-27,Autumn,20261,7916db935f,Completed,1,84.00,1,First,0,0,0
+OSC,Oscar University,Computing,Computing,Software Development,-,Programming Fundamentals,2026-27 S1,2026-27,Autumn,20261,86dbca7716,Completed,1,78.00,1,First,0,0,0
+OSC,Oscar University,Computing,Computing,Software Development,-,Programming Fundamentals,2026-27 S1,2026-27,Autumn,20261,a7d149ceb5,Completed,1,81.00,1,First,0,0,0
+OSC,Oscar University,Computing,Computing,Software Development,-,Programming Fundamentals,2026-27 S1,2026-27,Autumn,20261,b43709e77c,Completed,1,75.00,1,First,0,0,0
+OSC,Oscar University,Computing,Computing,Software Development,-,Programming Fundamentals,2026-27 S1,2026-27,Autumn,20261,293dd2e2f7,Completed,1,79.00,1,First,0,0,0
+OSC,Oscar University,Computing,Computing,Software Development,-,Programming Fundamentals,2026-27 S1,2026-27,Autumn,20261,af46c52946,Completed,1,73.00,1,First,0,0,0
+ROB,Roberto University,Science,Maths & Science,Statistics,-,Descriptive Statistics,2025-26 S1,2025-26,Autumn,20251,7f492b4b8b,Completed,1,62.50,1,2:1,0,0,0
+ROB,Roberto University,Science,Maths & Science,Statistics,-,Descriptive Statistics,2025-26 S1,2025-26,Autumn,20251,9c420e9f27,Completed,1,81.00,1,First,0,0,0
+ROB,Roberto University,Science,Maths & Science,Statistics,-,Descriptive Statistics,2025-26 S1,2025-26,Autumn,20251,cfd5053da8,Completed,1,73.50,1,First,0,0,0
+ROB,Roberto University,Business,Business,Business Basics,-,Introduction to Business,2025-26 S1,2025-26,Autumn,20251,b46a406295,Completed,1,80.00,1,First,0,0,0
+ROB,Roberto University,Business,Business,Business Basics,-,Introduction to Business,2025-26 S1,2025-26,Autumn,20251,7079719379,Completed,1,72.00,1,First,0,0,0
+ROB,Roberto University,Business,Business,Business Basics,-,Introduction to Business,2025-26 S1,2025-26,Autumn,20251,7f492b4b8b,Completed,1,55.00,1,2:2,0,0,0
+ROB,Roberto University,Design,Arts & Social Sciences,Graphic Design,-,Layout and Typography,2025-26 S1,2025-26,Autumn,20251,cfd5053da8,Completed,1,69.00,1,2:1,0,0,0
+ROB,Roberto University,Design,Arts & Social Sciences,Graphic Design,-,Layout and Typography,2025-26 S1,2025-26,Autumn,20251,b46a406295,Completed,1,76.00,1,First,0,0,0
+ROB,Roberto University,Computing,Computing,Programming Fundamentals,-,Python Basics,2025-26 S1,2025-26,Autumn,20251,3088445548,Completed,1,75.00,1,First,0,0,0
+ROB,Roberto University,Computing,Computing,Programming Fundamentals,-,Python Basics,2025-26 S1,2025-26,Autumn,20251,9c420e9f27,Completed,1,75.50,1,First,0,0,0
+ROB,Roberto University,Computing,Computing,Programming Fundamentals,-,Python Basics,2025-26 S1,2025-26,Autumn,20251,587747c759,Completed,1,91.00,1,First,0,0,0
+ROB,Roberto University,Computing,Computing,Programming Fundamentals,-,Python Basics,2025-26 S1,2025-26,Autumn,20251,c6a7db9ee2,Completed,1,80.00,1,First,0,0,0
+ROB,Roberto University,Business,Business,Marketing Principles,-,Digital Marketing,2025-26 S2,2025-26,Spring,20252,7079719379,Completed,1,68.50,1,2:1,0,0,0
+ROB,Roberto University,Business,Business,Marketing Principles,-,Digital Marketing,2025-26 S2,2025-26,Spring,20252,b46a406295,Completed,1,85.50,1,First,0,0,0
+ROB,Roberto University,Computing,Computing,Programming Fundamentals,-,Functions and Data,2025-26 S2,2025-26,Spring,20252,c6a7db9ee2,Completed,1,82.00,1,First,0,0,0
+ROB,Roberto University,Computing,Computing,Programming Fundamentals,-,Functions and Data,2025-26 S2,2025-26,Spring,20252,587747c759,Completed,1,87.50,1,First,0,0,0
+ROB,Roberto University,Computing,Computing,Programming Fundamentals,-,Functions and Data,2025-26 S2,2025-26,Spring,20252,3088445548,Completed,1,70.50,1,First,0,0,0
+ROB,Roberto University,Computing,Computing,Database Design,-,Relational Model,2025-26 S2,2025-26,Spring,20252,3088445548,Completed,1,58.00,1,2:2,0,0,0
+ROB,Roberto University,Computing,Computing,Database Design,-,Relational Model,2025-26 S2,2025-26,Spring,20252,587747c759,Completed,1,93.00,1,First,0,0,0
+ROB,Roberto University,Computing,Computing,Database Design,-,Relational Model,2025-26 S2,2025-26,Spring,20252,c6a7db9ee2,Completed,1,74.00,1,First,0,0,0
+ROB,Roberto University,Computing,Computing,Database Design,-,SQL Queries,2025-26 S2,2025-26,Spring,20252,3088445548,Completed,1,61.00,1,2:1,0,0,0
+ROB,Roberto University,Computing,Computing,Database Design,-,SQL Queries,2025-26 S2,2025-26,Spring,20252,587747c759,Completed,1,90.00,1,First,0,0,0
+ROB,Roberto University,Computing,Computing,Database Design,-,SQL Queries,2025-26 S2,2025-26,Spring,20252,c6a7db9ee2,Completed,1,88.50,1,First,0,0,0
+ROB,Roberto University,Business,Business,Business Basics,-,Introduction to Business,2026-27 S1,2026-27,Autumn,20261,64a9a48c11,Enrolled,0,,,,0,0,0
+ROB,Roberto University,Business,Business,Business Basics,-,Introduction to Business,2026-27 S1,2026-27,Autumn,20261,c8100c0284,Enrolled,0,,,,0,0,0
+ROB,Roberto University,Business,Business,Business Basics,-,Introduction to Business,2026-27 S1,2026-27,Autumn,20261,4259248759,Enrolled,0,,,,0,0,0
+ROB,Roberto University,Business,Business,Business Basics,-,Introduction to Business,2026-27 S1,2026-27,Autumn,20261,a5b56edad4,Enrolled,0,,,,0,0,0
+ROB,Roberto University,Computing,Computing,Programming Fundamentals,-,Python Basics,2026-27 S1,2026-27,Autumn,20261,64a9a48c11,Enrolled,0,,,,0,0,0
+ROB,Roberto University,Computing,Computing,Programming Fundamentals,-,Python Basics,2026-27 S1,2026-27,Autumn,20261,c8100c0284,Enrolled,0,,,,0,0,0
+ROB,Roberto University,Computing,Computing,Programming Fundamentals,-,Python Basics,2026-27 S1,2026-27,Autumn,20261,a5b56edad4,Enrolled,0,,,,0,0,0
+ROB,Roberto University,Computing,Computing,Programming Fundamentals,-,Python Basics,2026-27 S1,2026-27,Autumn,20261,4259248759,Enrolled,0,,,,0,0,0
+ROB,Roberto University,Computing,Computing,Advanced Databases,-,Query Optimization,2026-27 S1,2026-27,Autumn,20261,587747c759,Enrolled,0,,,,0,0,0
+ROB,Roberto University,Computing,Computing,Advanced Databases,-,Query Optimization,2026-27 S1,2026-27,Autumn,20261,c6a7db9ee2,Enrolled,0,,,,0,0,0
+ROG,Rogelio University,Mathematics,Maths & Science,Calculus I,MAT101-M1,Limits and Derivatives,2025-26 S2,2025-26,Spring,20252,2191efa9ea,Completed,1,79.50,1,First,0,0,0
+ROG,Rogelio University,Mathematics,Maths & Science,Calculus I,MAT101-M1,Limits and Derivatives,2025-26 S2,2025-26,Spring,20252,46a3b031fc,Completed,1,85.00,1,First,0,0,0
+ROG,Rogelio University,Mathematics,Maths & Science,Calculus I,MAT101-M1,Limits and Derivatives,2025-26 S2,2025-26,Spring,20252,5c8308ae12,Completed,1,71.00,1,First,0,0,0
+ROG,Rogelio University,Business,Business,Principles of Management,BUS101-M1,Management Foundations,2025-26 S2,2025-26,Spring,20252,629e5bb534,Completed,1,90.00,1,First,0,0,0
+ROG,Rogelio University,Business,Business,Principles of Management,BUS101-M1,Management Foundations,2025-26 S2,2025-26,Spring,20252,30eefa1e95,Completed,1,88.25,1,First,0,0,0
+ROG,Rogelio University,Business,Business,Principles of Management,BUS101-M1,Management Foundations,2025-26 S2,2025-26,Spring,20252,39491f6d7e,Completed,1,76.50,1,First,0,0,0
+ROG,Rogelio University,Computer Science,Computing,Introduction to Programming,CS101-M1,Python Basics,2025-26 S2,2025-26,Spring,20252,5c8308ae12,Completed,1,65.50,1,2:1,0,0,0
+ROG,Rogelio University,Computer Science,Computing,Introduction to Programming,CS101-M1,Python Basics,2025-26 S2,2025-26,Spring,20252,8888a6e91e,Completed,1,89.00,1,First,0,0,0
+ROG,Rogelio University,Computer Science,Computing,Introduction to Programming,CS101-M1,Python Basics,2025-26 S2,2025-26,Spring,20252,2191efa9ea,Completed,1,82.00,1,First,0,0,0
+ROG,Rogelio University,Computer Science,Computing,Introduction to Programming,CS101-M1,Python Basics,2025-26 S2,2025-26,Spring,20252,02a254c157,Completed,1,58.75,1,2:2,0,0,0
+ROG,Rogelio University,Computer Science,Computing,Introduction to Programming,CS101-M1,Python Basics,2025-26 S2,2025-26,Spring,20252,629e5bb534,Completed,1,95.00,1,First,0,0,0
+ROG,Rogelio University,Computer Science,Computing,Introduction to Programming,CS101-M1,Python Basics,2025-26 S2,2025-26,Spring,20252,30eefa1e95,Completed,1,78.00,1,First,0,0,0
+ROG,Rogelio University,Computer Science,Computing,Introduction to Programming,CS101-M1,Python Basics,2025-26 S2,2025-26,Spring,20252,46a3b031fc,Completed,1,92.50,1,First,0,0,0
+ROG,Rogelio University,Computer Science,Computing,Introduction to Programming,CS101-M2,Control Structures,2026-27 S1,2026-27,Autumn,20261,39491f6d7e,Enrolled,0,,,,0,0,0
+ROG,Rogelio University,Computer Science,Computing,Introduction to Programming,CS101-M2,Control Structures,2026-27 S1,2026-27,Autumn,20261,7347f3f46c,Enrolled,0,,,,0,0,0
+ROG,Rogelio University,Computer Science,Computing,Introduction to Programming,CS101-M2,Control Structures,2026-27 S1,2026-27,Autumn,20261,65fbc63df6,Enrolled,0,,,,0,0,0
+ROG,Rogelio University,Computer Science,Computing,Introduction to Programming,CS101-M2,Control Structures,2026-27 S1,2026-27,Autumn,20261,02a254c157,Enrolled,0,,,,0,0,0
+ROG,Rogelio University,Computer Science,Computing,Databases,CS201-M1,ER Modelling,2026-27 S1,2026-27,Autumn,20261,46a3b031fc,Enrolled,0,,,,0,0,0
+ROG,Rogelio University,Computer Science,Computing,Databases,CS201-M1,ER Modelling,2026-27 S1,2026-27,Autumn,20261,5c8308ae12,Enrolled,0,,,,0,0,0
+ROG,Rogelio University,Business,Business,Principles of Management,BUS101-M1,Management Foundations,2026-27 S1,2026-27,Autumn,20261,8888a6e91e,Enrolled,0,,,,0,0,0
+ROG,Rogelio University,Business,Business,Principles of Management,BUS101-M1,Management Foundations,2026-27 S1,2026-27,Autumn,20261,7347f3f46c,Enrolled,0,,,,0,0,0
+ROG,Rogelio University,Business,Business,Principles of Management,BUS101-M1,Management Foundations,2026-27 S1,2026-27,Autumn,20261,65fbc63df6,Enrolled,0,,,,0,0,0
+ROG,Rogelio University,Computer Science,Computing,Databases,CS201-M2,SQL with PostgreSQL,2026-27 S1,2026-27,Autumn,20261,46a3b031fc,Enrolled,0,,,,0,0,0
+STE,Stephanie University,School of Computing and Data,Computing,Higher Diploma in Data Analytics,ANL106,Data Management and Databases,2026-27 S1,2026-27,Autumn,20261,176c8646f7,Enrolled,1,85.00,1,First,0,0,0
+STE,Stephanie University,School of Computing and Data,Computing,Higher Diploma in Data Analytics,ANL107,Statistical Programming in R,2026-27 S2,2026-27,Spring,20262,734098b445,Enrolled,1,72.00,1,First,0,0,0
+STE,Stephanie University,School of Computing and Data,Computing,BSc in Computer Science,CS201,Algorithms and Data Structures,2026-27 SU,2026-27,Summer,20263,8ef8c93b67,Enrolled,1,64.00,1,2:1,0,0,0
+STE,Stephanie University,School of Business and Finance,Business,MSc in Financial Technology,FIN301,Quantitative Risk Analysis,2027-28 S1,2027-28,Autumn,20271,60c788d1a9,Enrolled,1,91.00,1,First,0,0,0
+STE,Stephanie University,School of Business and Finance,Business,BA in Economics and Policy,ECON101,Microeconomics Principles,2027-28 S2,2027-28,Spring,20272,5f043a4dd2,Completed,1,55.00,1,2:2,0,0,0
+STE,Stephanie University,School of Arts and Humanities,Arts & Social Sciences,BA in Digital Media,DIG105,Visual Storytelling and UX,2027-28 SU,2027-28,Summer,20273,c0ba9570e2,Enrolled,1,78.00,1,First,0,0,0
